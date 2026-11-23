@@ -75,7 +75,7 @@ const translations: Record<string, any> = {
     updatesEyebrow: '持续更新', updatesTitle: '新冒险，已就位', updatesBody: '现已收录《宝可梦传说 Z-A》、DLC 与互动地图等最新内容。', updatesLink: '查看全部更新日志',
     downloadEyebrow: '立即获取破壳萌图鉴', downloadTitle: '选择你的平台', downloadBody: '',
     official: '官方渠道', open: '前往商店', global: '全球', regions: '部分地区可用',
-    footer: '由粉丝独立制作的非官方应用，与 Nintendo、GAME FREAK 或 The Pokémon Company 无任何关联。', legal: '法律与支持', globalSite: 'Global', chinaSite: '中国大陆',
+    footer: '由粉丝独立制作的非官方应用，与 Nintendo、GAME FREAK 或 The Pokémon Company 无任何关联。', legal: '法律与支持', globalSite: '国际版', chinaSite: '中国大陆',
   },
 }
 
@@ -105,9 +105,9 @@ const copy = computed(() => {
 
 const stores = [
   { name: 'App Store', badge: 'app-store-badge-zh-hans.svg', url: 'https://apps.apple.com/us/app/pocket-gallery-app/id6464266038' },
-  { name: 'Explore it on AppGallery', badge: 'app-gallery-badge-en.png', url: 'https://url.cloud.huawei.com/nlFEFYg8Cc?shareTo=qrcode' },
-  { name: '鸿蒙 NEXT', badge: 'harmonyos-next-badge.webp', url: 'https://appgallery.huawei.com/app/detail?id=com.eurekaffeine.pocketgallery.sino&channelId=SHARE&source=appshare', compact: true },
-  { name: '应用宝', badge: 'myapp-badge.svg', url: 'https://sj.qq.com/appdetail/com.eurekaffeine.pokedex.sino', compact: true },
+  { name: '华为应用市场', icon: 'appgallery-icon.png', url: 'https://url.cloud.huawei.com/nlFEFYg8Cc?shareTo=qrcode' },
+  { name: '鸿蒙 NEXT', badge: 'harmonyos-next-badge.webp', url: 'https://appgallery.huawei.com/app/detail?id=com.eurekaffeine.pocketgallery.sino&channelId=SHARE&source=appshare', wordmark: true },
+  { name: '腾讯应用宝', badge: 'myapp-badge.svg', url: 'https://sj.qq.com/appdetail/com.eurekaffeine.pokedex.sino', wordmark: true },
 ]
 
 const languages = [['简体中文', '/']]
@@ -191,9 +191,35 @@ onBeforeUnmount(() => {
         </div>
       </section>
 
-      <section id="download" class="pg-download"><div class="pg-shell"><p class="pg-eyebrow">{{ copy.downloadEyebrow }}</p><h2>{{ copy.downloadTitle }}</h2><div class="pg-store-badges"><a v-for="store in stores" :key="store.name" :href="store.url" target="_blank" rel="noopener" class="pg-store-badge" :class="{ compact: store.compact }" :aria-label="store.name"><img :src="withBase(`/${store.badge}`)" :alt="store.name"></a></div></div></section>
+      <section id="download" class="pg-download">
+        <div class="pg-shell">
+          <p class="pg-eyebrow">{{ copy.downloadEyebrow }}</p><h2>{{ copy.downloadTitle }}</h2>
+          <div class="pg-store-badges">
+            <a v-for="store in stores" :key="store.name" :href="store.url" target="_blank" rel="noopener noreferrer" class="pg-store-badge" :aria-label="`${copy.open}：${store.name}`">
+              <span v-if="store.icon" class="pg-appgallery"><img :src="withBase(`/${store.icon}`)" alt="">{{ store.name }}</span>
+              <img v-else :class="{ 'pg-wordmark': store.wordmark }" :src="withBase(`/${store.badge}`)" :alt="store.name">
+            </a>
+          </div>
+        </div>
+      </section>
     </main>
 
-    <footer class="pg-footer"><div class="pg-shell"><div class="pg-footer-brand"><img :src="withBase('/logo.png')" alt=""><strong>{{ copy.brand }}</strong></div><p>{{ copy.footer }}</p><small>© 2022–2026 破壳萌图鉴 · <a href="https://beian.miit.gov.cn/">苏ICP备2023003413号-1</a> · <a href="https://beian.mps.gov.cn/#/query/webSearch?code=32059002005040">苏公网安备32059002005040号</a></small></div></footer>
+    <footer class="pg-footer">
+      <div class="pg-shell">
+        <div class="pg-footer-brand"><img :src="withBase('/logo.png')" alt=""><strong>{{ copy.brand }}</strong></div>
+        <p>{{ copy.footer }}</p>
+        <small class="pg-footer-meta">
+          <span>© 2022–2026 {{ copy.brand }}</span>
+          <span class="pg-registration">
+            <a href="https://beian.miit.gov.cn/">苏ICP备2023003413号-1</a>
+            <span aria-hidden="true">·</span>
+            <a href="https://beian.mps.gov.cn/#/query/webSearch?code=32059002005040">
+              <img :src="withBase('/beian.png')" width="18" height="20" alt="">
+              <span>苏公网安备32059002005040号</span>
+            </a>
+          </span>
+        </small>
+      </div>
+    </footer>
   </div>
 </template>

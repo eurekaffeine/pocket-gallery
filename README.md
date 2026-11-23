@@ -24,6 +24,8 @@
 
 Visit our official documentation website: [Pocket Gallery Docs](https://eurekaffeine.github.io/pocket-gallery/)
 
+The mainland download section uses [Huawei’s AppGallery icon](https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/mobileservices/appgallery/images/hero/introduction-to-appgallrey.png) beside the Chinese store name. Keep the Android AppGallery link separate from the HarmonyOS NEXT listing. The HarmonyOS NEXT and Tencent MyApp wordmarks use a white backing in both themes; keep the artwork unmodified.
+
 The website is built with VuePress and includes:
 - Comprehensive release notes
 - FAQ section
