@@ -1,6 +1,8 @@
 # Pocket Gallery China deployment
 
-The China site is published with one command:
+The GitHub publishing workflow builds `china-version` into `china-dist`. Its ECS
+receiver setup is documented in `ops/CHINA-ECS.md` in the source repository.
+The previous local Gitee deployment uses one command:
 
 ```bash
 yarn deploy:china
