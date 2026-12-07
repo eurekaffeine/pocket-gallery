@@ -45,18 +45,19 @@ mv -T "\$tmp" /home/deploy/.local/bin/activate-china-dist.py
 EOF
 ```
 
-Create one fixed Cloud Assistant shell command per site. Use the exact installed
-path followed by the literal site name `pocket-gallery` or `sapphire-star-codex`.
-Run each once with `--check` to validate artifact access, then once without it to
-activate. For automatic deployment, schedule each fixed command at a **10-minute
-interval**, with a **5-minute timeout** and Linux user **deploy**. Retain the
-invocation IDs in the operations record so the schedules can be stopped for
-maintenance. Check the execution results in Cloud Assistant. The ECS host pulls
-artifacts over outbound HTTPS, so GitHub requires no ECS access key or SSH access.
+## Deploy on request
+
+GitHub prepares the artifact on each merge. Activate the requested site through
+Cloud Assistant using **Run once now** as **deploy**, with a five-minute timeout.
+The personal Codex skill `$deploy-china-sites` checks the source, artifact and live
+revisions and prepares a command pinned to the requested release. It can use a
+temporary verified receiver on the first run. A preparation-only request ends
+with the command file. Keep the invocation ID and verify the public site after
+execution. Leave recurrence disabled.
 
 ```bash
-/home/deploy/.local/bin/activate-china-dist.py pocket-gallery
-/home/deploy/.local/bin/activate-china-dist.py sapphire-star-codex
+/home/deploy/.local/bin/activate-china-dist.py pocket-gallery --check
+/home/deploy/.local/bin/activate-china-dist.py sapphire-star-codex --check
 ```
 
 ## Verify and roll back
@@ -70,10 +71,10 @@ curl -fsS "https://sapphire-star-codex.pocket-gallery.cn/version.json?check=$(da
 ```
 
 To reverse a content change, revert it on `china-version` and publish the new
-revision through the same workflow. For immediate manual rollback, stop that
-site’s schedule first, acquire its `deploy.lock`, and atomically repoint `current`
-to the previously reported release. Verify its marker before resuming deployment.
+revision through the same workflow, then request its activation. For immediate
+manual rollback, acquire the site's `deploy.lock` and atomically repoint `current`
+to the previously reported release. Verify its public marker and changed page.
 
 Alibaba Cloud documents [running commands as a regular user](https://www.alibabacloud.com/help/en/ecs/user-guide/run-cloud-assistant-commands-as-a-regular-user),
-[command scheduling and timeouts](https://www.alibabacloud.com/help/en/ecs/user-guide/run-a-command),
+[running a command once](https://www.alibabacloud.com/help/en/ecs/user-guide/run-a-command),
 and [invocation results](https://www.alibabacloud.com/help/en/ecs/developer-reference/api-ecs-2014-05-26-describeinvocationresults).
