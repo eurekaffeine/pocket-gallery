@@ -88,7 +88,9 @@ This script will:
 
 ### China deployment
 
-The `china-version` branch uses Gitee and Alibaba Cloud ECS Cloud Assistant:
+The `china-version` GitHub workflow publishes the built site to `china-dist`.
+The [China ECS receiver](ops/CHINA-ECS.md) activates releases on the existing
+Nginx host. The previous Gitee-based manual deployment remains available:
 
 ```bash
 yarn deploy:china
