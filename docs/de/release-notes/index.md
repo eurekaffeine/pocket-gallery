@@ -3,6 +3,14 @@
 
 ### V4.0
 
+#### 4.0.1
+
+- Durchsuche Items nach Kategorien und sieh je nach Spiel Wirkung, Fundorte sowie Namen in anderen Sprachen an, sofern verfügbar
+- Filtere Pokémon auf Attacken- und Fähigkeitsseiten nach Spiel und sieh nach, wie sich Pokémon-Werte, Attacken und Fähigkeiten im Laufe der Spiele verändert haben, sofern verfügbar
+- Suche nach Pokémon, Attacken und Fähigkeiten auch mit erfassten früheren und regionalen Namen (sowie Kana-Abgleich auf Japanisch) und durchsuche Listen in Attacken-, Fähigkeits- und Ei-Gruppen-Details
+- Fehlende Pokémon-Formen hinzugefügt, Pokédex-Einträge für viele alternative Formen erweitert und ausgewählte Attacken- und Lernset-Daten aktualisiert
+- Einige weitere Probleme behoben
+
 #### 4.0.0
 
 - Spiele-Pokédex zum Erfassen des Fortschritts für Gesehen und Erhalten hinzugefügt
@@ -273,6 +281,15 @@ _(1.5.2301241051)_
 ## iOS
 
 ### V1.4
+
+#### 1.4.8
+
+- Durchsuche Items nach Kategorien und sieh je nach Spiel Wirkung, Fundorte sowie Namen in anderen Sprachen an, sofern verfügbar
+- Filtere Pokémon auf Attacken- und Fähigkeitsseiten nach Spiel und sieh nach, wie sich Pokémon-Werte, Attacken und Fähigkeiten im Laufe der Spiele verändert haben, sofern verfügbar
+- Suche nach Pokémon, Attacken und Fähigkeiten auch mit erfassten früheren und regionalen Namen (sowie Kana-Abgleich auf Japanisch) und durchsuche Listen in Attacken-, Fähigkeits- und Ei-Gruppen-Details
+- Gespeicherte Pokémon, Teams und Teammitglieder lassen sich jetzt neu anordnen
+- Fehlende Pokémon-Formen hinzugefügt, Pokédex-Einträge für viele alternative Formen erweitert und ausgewählte Attacken- und Lernset-Daten aktualisiert
+- Einige weitere Probleme behoben
 
 #### 1.4.7
 

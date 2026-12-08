@@ -4,6 +4,14 @@
 
 ### V4.0
 
+#### 4.0.1
+
+- Browse items by category, and view item effects, how to get them by game, and names in other languages, where available
+- Filter Pokémon by game on move and ability pages, and see how Pokémon stats, moves, and abilities changed across games, where available
+- Search Pokémon, moves, and abilities by supported former and regional names (with kana matching in Japanese), and search lists in move, ability, and egg group details
+- Added missing Pokémon forms, expanded Pokédex entries for many alternate forms, and updated selected move and learnset data
+- Fixed some other issues
+
 #### 4.0.0
 
 - Added Game Pokédex to track Seen and Caught progress
@@ -366,6 +374,15 @@ _(1.5.2301241051)_
 ## iOS
 
 ### V1.4
+
+#### 1.4.8
+
+- Browse items by category, and view item effects, how to get them by game, and names in other languages, where available
+- Filter Pokémon by game on move and ability pages, and see how Pokémon stats, moves, and abilities changed across games, where available
+- Search Pokémon, moves, and abilities by supported former and regional names (with kana matching in Japanese), and search lists in move, ability, and egg group details
+- Reorder saved Pokémon, teams, and team members
+- Added missing Pokémon forms, expanded Pokédex entries for many alternate forms, and updated selected move and learnset data
+- Fixed some other issues
 
 #### 1.4.7
 

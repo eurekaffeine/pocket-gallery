@@ -3,6 +3,14 @@
 
 ### V4.0
 
+#### 4.0.1
+
+- Sfoglia gli strumenti per categoria e consulta, quando disponibili, gli effetti, come ottenerli nei vari giochi e i nomi in altre lingue
+- Filtra i Pokémon per gioco nelle schede di mosse e abilità e scopri come sono cambiate le statistiche, le mosse e le abilità da un gioco all’altro, quando disponibili
+- Cerca Pokémon, mosse e abilità anche con i nomi precedenti e regionali supportati (con corrispondenza dei kana in giapponese) e cerca negli elenchi delle schede di mosse, abilità e gruppi uova
+- Aggiunte forme di Pokémon mancanti, ampliate le voci del Pokédex per molte forme alternative e aggiornati alcuni dati su mosse e mosse apprendibili
+- Risolti altri problemi
+
 #### 4.0.0
 
 - Aggiunto il Pokédex dei giochi per registrare i progressi Visto e Ottenuto
@@ -274,6 +282,15 @@ _(1.5.2301241051)_
 ## iOS
 
 ### V1.4
+
+#### 1.4.8
+
+- Sfoglia gli strumenti per categoria e consulta, quando disponibili, gli effetti, come ottenerli nei vari giochi e i nomi in altre lingue
+- Filtra i Pokémon per gioco nelle schede di mosse e abilità e scopri come sono cambiate le statistiche, le mosse e le abilità da un gioco all’altro, quando disponibili
+- Cerca Pokémon, mosse e abilità anche con i nomi precedenti e regionali supportati (con corrispondenza dei kana in giapponese) e cerca negli elenchi delle schede di mosse, abilità e gruppi uova
+- Riordina i Pokémon salvati, le squadre e i membri della squadra
+- Aggiunte forme di Pokémon mancanti, ampliate le voci del Pokédex per molte forme alternative e aggiornati alcuni dati su mosse e mosse apprendibili
+- Risolti altri problemi
 
 #### 1.4.7
 

@@ -3,6 +3,14 @@
 
 ### V4.0
 
+#### 4.0.1
+
+- Explora los objetos por categoría y consulta, cuando hay datos, para qué sirven, cómo conseguirlos en cada juego y sus nombres en otros idiomas
+- Filtra Pokémon por juego en las fichas de movimientos y habilidades, y consulta cómo han cambiado las características, los movimientos y las habilidades entre juegos, cuando hay datos
+- Busca Pokémon, movimientos y habilidades por los nombres anteriores y regionales incluidos (con coincidencia de kana en japonés) y busca en las listas de fichas de movimientos, habilidades y grupos de huevo
+- Se añadieron formas de Pokémon que faltaban, se ampliaron las entradas de la Pokédex para muchas formas alternativas y se actualizaron datos seleccionados de movimientos y aprendizajes
+- Se corrigieron otros problemas
+
 #### 4.0.0
 
 - Se añadió la Pokédex de juegos para registrar el progreso Visto y Obtenido
@@ -274,6 +282,15 @@ _(1.5.2301241051)_
 ## iOS
 
 ### V1.4
+
+#### 1.4.8
+
+- Explora los objetos por categoría y consulta, cuando hay datos, para qué sirven, cómo conseguirlos en cada juego y sus nombres en otros idiomas
+- Filtra Pokémon por juego en las fichas de movimientos y habilidades, y consulta cómo han cambiado las características, los movimientos y las habilidades entre juegos, cuando hay datos
+- Busca Pokémon, movimientos y habilidades por los nombres anteriores y regionales incluidos (con coincidencia de kana en japonés) y busca en las listas de fichas de movimientos, habilidades y grupos de huevo
+- Reorganiza los Pokémon guardados, los equipos y los miembros de cada equipo
+- Se añadieron formas de Pokémon que faltaban, se ampliaron las entradas de la Pokédex para muchas formas alternativas y se actualizaron datos seleccionados de movimientos y aprendizajes
+- Se corrigieron otros problemas
 
 #### 1.4.7
 

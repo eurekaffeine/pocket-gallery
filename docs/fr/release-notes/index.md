@@ -3,6 +3,14 @@
 
 ### V4.0
 
+#### 4.0.1
+
+- Parcourez les objets par catégorie et consultez, selon les données disponibles, leur effet, comment les obtenir selon le jeu et leurs noms dans d’autres langues
+- Filtrez les Pokémon par jeu sur les fiches de capacités et de talents, et découvrez comment les statistiques, les capacités et les talents ont évolué d’un jeu à l’autre, selon les données disponibles
+- Retrouvez Pokémon, capacités et talents avec les anciens noms et noms régionaux répertoriés (et la correspondance des kanas en japonais), et recherchez dans les listes des fiches de capacités, de talents et de groupes d’œufs
+- Ajout de formes de Pokémon manquantes, enrichissement des entrées du Pokédex pour de nombreuses formes alternatives et mise à jour de certaines données de capacités et d’apprentissage
+- Correction d’autres problèmes
+
 #### 4.0.0
 
 - Ajout du Pokédex par jeu pour suivre la progression Vu et Obtenu
@@ -275,6 +283,15 @@ _(1.5.2301241051)_
 ## iOS
 
 ### V1.4
+
+#### 1.4.8
+
+- Parcourez les objets par catégorie et consultez, selon les données disponibles, leur effet, comment les obtenir selon le jeu et leurs noms dans d’autres langues
+- Filtrez les Pokémon par jeu sur les fiches de capacités et de talents, et découvrez comment les statistiques, les capacités et les talents ont évolué d’un jeu à l’autre, selon les données disponibles
+- Retrouvez Pokémon, capacités et talents avec les anciens noms et noms régionaux répertoriés (et la correspondance des kanas en japonais), et recherchez dans les listes des fiches de capacités, de talents et de groupes d’œufs
+- Réorganisez les Pokémon enregistrés, les équipes et les membres d’équipe
+- Ajout de formes de Pokémon manquantes, enrichissement des entrées du Pokédex pour de nombreuses formes alternatives et mise à jour de certaines données de capacités et d’apprentissage
+- Correction d’autres problèmes
 
 #### 1.4.7
 
